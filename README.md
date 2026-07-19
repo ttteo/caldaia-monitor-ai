@@ -1,4 +1,4 @@
-# Caldaia Monitor
+# Boiler Monitor
 
 Real-time object detection and surveillance system for a remote camera feed. The application ingests a raw video stream from a Raspberry Pi over TCP, runs YOLOv8 inference on each frame, and serves an annotated live feed through a web interface with configurable alerting.
 
@@ -80,7 +80,7 @@ URL = f"tcp://{PI_IP}:8888"
 The notification endpoint is read from the environment and notifications are silently disabled when it is unset:
 
 ```bash
-export CALDAIA_WEBHOOK_URL="https://discord.com/api/webhooks/..."
+export BOILER_WEBHOOK_URL="https://discord.com/api/webhooks/..."
 ```
 
 Detection thresholds and surveillance rules are defined as module-level constants in `web_app.py`.

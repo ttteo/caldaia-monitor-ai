@@ -57,7 +57,7 @@ def main():
         cv2.putText(annotated, f"YOLO: {'ON' if yolo_enabled else 'OFF'} (Y)", (10, info_y), 
                     cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0) if yolo_enabled else (0, 0, 255), 2)
 
-        cv2.imshow("Caldaia Monitor", annotated)
+        cv2.imshow("Boiler Monitor", annotated)
         
         # Gestione tasti
         key = cv2.waitKey(1) & 0xFF

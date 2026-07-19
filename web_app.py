@@ -14,7 +14,7 @@ PI_IP = "192.168.1.171"
 URL = f"tcp://{PI_IP}:8888"
 
 # Webhook notifiche
-WEBHOOK_URL = os.getenv("CALDAIA_WEBHOOK_URL", "")
+WEBHOOK_URL = os.getenv("BOILER_WEBHOOK_URL", "")
 
 # Soglie
 DETECTION_CONFIDENCE = 0.80
@@ -77,7 +77,7 @@ def build_webhook_payload(message, title, extra=None, color=0xFF4444):
     }
 
 
-def send_webhook_notification(message, title="Caldaia Monitor", extra=None, color=0xFF4444):
+def send_webhook_notification(message, title="Boiler Monitor", extra=None, color=0xFF4444):
     if not WEBHOOK_URL:
         return
 
@@ -250,7 +250,7 @@ HTML_TEMPLATE = """
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Caldaia Monitor</title>
+    <title>Boiler Monitor</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -363,7 +363,7 @@ HTML_TEMPLATE = """
 </head>
 <body>
     <div class="container">
-        <h1>Caldaia Monitor</h1>
+        <h1>Boiler Monitor</h1>
 
         <div class="video-container">
             <img src="/video_feed" alt="Live Feed">
